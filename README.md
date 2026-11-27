@@ -3,9 +3,7 @@
 </p>
 
 <p align="center">
-  <img alt="followers" title="Follow me on Github" src="https://img.shields.io/github/followers/EthanL06?color=236ad3&style=for-the-badge&logo=github&label=Follow"/>
   <img alt="views" title="Views" src="https://komarev.com/ghpvc/?username=EthanL06&style=for-the-badge"/>
-  <img src="https://img.shields.io/github/stars/EthanL06?label=Stars&style=for-the-badge" alt="stars">
 </p>
 
 <p align="center">
